@@ -1,5 +1,3 @@
-
-
 body {
     background-color: #d9ecff;
     font-family: "Times New Roman", Times, serif;
@@ -78,5 +76,23 @@ footer {
     margin-top: 40px;
     font-size: 0.9em;
 }
+.prodotto {
+	background-color: white;
+	padding: 20px;
+	margin: 20px 0;
+	border: 1px solid #dddddd;
+	border-radius: 10px;
+}
+ 
+.prodotto img {
+	max-width: 200px;
+	height: auto;
+}
+<div class="prodotto">
+	<h2></h2>
+	<img src="immagini/felpa.jpg" alt="Felpa sportiva">
+	<p>Felpa comoda per tutti i giorni.</p>
+    <p><strong>Prezzo:</strong> 39,90 €</p>
+</div>
 
 
